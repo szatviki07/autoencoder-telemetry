@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific: datasets
+data/raw/
+data/processed/
+
+# Trained models and checkpoints
+*.pth
+*.pt
+*.onnx
+
+# Generated experiment outputs
+results/*
+!results/.gitkeep
+
+# Python environment
+.venv/
+
+# Temporary files
+*.tmp
+*.bak
